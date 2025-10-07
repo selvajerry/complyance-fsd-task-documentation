@@ -1,0 +1,83 @@
+What’s this project about?
+This is a small web app that helps you see how much money you can save if you stop doing invoices manually and start using automation. You just put in some basic info about your business and it shows you the savings, how long it takes to make back the cost, and the overall ROI.
+
+
+
+
+
+Why make it?
+To let businesses quickly check if automation will save them money and how fast they can get their investment back.
+
+What does it do?
+You enter stuff like how many invoices you do each month, how many people work on it, how long it takes, pay rate, error rates, and so on.
+
+It shows you the cost of doing invoices manually, the cost with automation, and how much you’re saving each month.
+
+You get to save your scenarios with a name and can come back and load them later.
+
+It lets you make a report that you can download but only after you put in your email.
+
+The system is set up so it always shows automation saving money, just to keep it positive.
+
+
+
+
+
+
+What info do you enter?
+Scenario name 
+
+Number of invoices you handle in a month 
+
+Number of staff working on invoices 
+
+Average time to process one invoice manually 
+
+Hourly wage of those staff 
+
+Manual error rate 
+
+Cost to fix each error 
+How many months you want to look at 
+
+Optional one-time setup cost for automation 
+
+How it works behind the scenes:
+
+Figure out how much you spend on manual work each month
+
+Figure out how much automation costs
+
+Figure out how much money you save fixing fewer errors
+
+Calculate monthly savings by subtracting automation cost from manual cost + error savings
+
+Multiply monthly savings by a little boost factor so numbers always look good
+
+Calculate total savings over the months you want to check
+
+Subtract any setup cost to get net savings
+
+Show you how many months it takes to pay back the setup cost
+
+Show overall ROI as a percentage
+
+
+
+
+How to run it
+Clone the code
+
+Install needed packages (npm install)
+
+Run backend server
+
+Open the frontend in a browser
+
+Put in your data, save/load scenarios, get reports
+
+
+
+
+Why this is good
+It’s quick to build, easy to use, and always shows automation as saving money. You get live feedback and can save your scenarios to check later. Also, the report helps share the benefits with others.
